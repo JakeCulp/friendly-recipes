@@ -1,0 +1,30 @@
+{
+  "name": "recipe-canvas",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "dev:netlify": "netlify dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@astrojs/react": "^4.4.0",
+    "@supabase/supabase-js": "^2.108.2",
+    "astro": "^5.14.1",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-zoom-pan-pinch": "^4.0.3",
+    "twilio": "^6.0.2"
+  },
+  "devDependencies": {
+    "@netlify/functions": "^4.2.5",
+    "@tailwindcss/vite": "^4.1.13",
+    "@types/react": "^19.1.13",
+    "@types/react-dom": "^19.1.9",
+    "netlify-cli": "^23.5.0",
+    "tailwindcss": "^4.1.13",
+    "typescript": "^5.9.2"
+  }
+}
